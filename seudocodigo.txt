@@ -1,0 +1,60 @@
+INICIO
+
+Mostrar "MENÚ PRINCIPAL"
+
+Mientras el usuario no seleccione salir hacer
+
+Mostrar opciones:
+
+1. Operaciones matemáticas
+2. Operaciones con conjuntos
+3. Operaciones lógicas
+4. Clasificación lógica
+5. Salir
+
+Leer opción
+
+Si opción = 1 entonces
+Leer número1
+Leer número2
+Realizar operación (suma, resta, multiplicación, etc.)
+Mostrar resultado
+
+Sino si opción = 2 entonces
+Leer conjunto A
+Leer conjunto B
+Realizar operación (unión, intersección, etc.)
+Mostrar resultado
+
+Sino si opción = 3 entonces
+Leer valor de p
+Leer valor de q
+Realizar operación lógica (AND, OR, NOT, etc.)
+Mostrar resultado
+
+Sino si opción = 4 entonces
+Inicializar lista de resultados
+
+```
+  Para cada combinación de p y q hacer  
+     Evaluar expresión lógica  
+     Guardar resultado  
+
+  Si todos los resultados son verdaderos entonces  
+     Mostrar "TAUTOLOGÍA"  
+  Sino si todos son falsos entonces  
+     Mostrar "CONTRADICCIÓN"  
+  Sino  
+     Mostrar "CONTINGENCIA"  
+```
+
+Sino si opción = 5 entonces
+Mostrar "Saliendo del programa"
+Terminar ciclo
+
+Sino
+Mostrar "Opción inválida"
+
+Fin Mientras
+
+FIN
